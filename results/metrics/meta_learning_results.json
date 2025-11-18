@@ -1,0 +1,140 @@
+{
+  "training_history": [
+    {
+      "epoch": 1,
+      "avg_rmse": 623.0532140902111
+    },
+    {
+      "epoch": 2,
+      "avg_rmse": 294.589470241751
+    },
+    {
+      "epoch": 3,
+      "avg_rmse": 362.61475729516576
+    },
+    {
+      "epoch": 4,
+      "avg_rmse": 508.25370963556423
+    },
+    {
+      "epoch": 5,
+      "avg_rmse": 312.4888433260577
+    },
+    {
+      "epoch": 6,
+      "avg_rmse": 458.087700852326
+    },
+    {
+      "epoch": 7,
+      "avg_rmse": 584.8476258175714
+    },
+    {
+      "epoch": 8,
+      "avg_rmse": 628.7894832406726
+    },
+    {
+      "epoch": 9,
+      "avg_rmse": 479.82060430731093
+    },
+    {
+      "epoch": 10,
+      "avg_rmse": 299.5663436480931
+    },
+    {
+      "epoch": 11,
+      "avg_rmse": 366.4159367254802
+    },
+    {
+      "epoch": 12,
+      "avg_rmse": 361.6131474120276
+    },
+    {
+      "epoch": 13,
+      "avg_rmse": 263.4461860358715
+    },
+    {
+      "epoch": 14,
+      "avg_rmse": 471.57947746344973
+    },
+    {
+      "epoch": 15,
+      "avg_rmse": 521.851551941463
+    },
+    {
+      "epoch": 16,
+      "avg_rmse": 307.93507285629
+    },
+    {
+      "epoch": 17,
+      "avg_rmse": 434.61122717176164
+    },
+    {
+      "epoch": 18,
+      "avg_rmse": 570.6714697693076
+    },
+    {
+      "epoch": 19,
+      "avg_rmse": 569.4269961331572
+    },
+    {
+      "epoch": 20,
+      "avg_rmse": 422.5725887502943
+    }
+  ],
+  "canada_adaptation": [
+    {
+      "region": "Alberta",
+      "zero_shot_rmse": 3.118560791015625,
+      "few_shot_rmse": 2.829253673553467,
+      "improvement_pct": 9.27694333538835
+    },
+    {
+      "region": "British Columbia",
+      "zero_shot_rmse": 3.1251683235168457,
+      "few_shot_rmse": 2.847405433654785,
+      "improvement_pct": 8.887933740141255
+    },
+    {
+      "region": "Manitoba",
+      "zero_shot_rmse": 3.138662815093994,
+      "few_shot_rmse": 2.8737895488739014,
+      "improvement_pct": 8.439048149622932
+    },
+    {
+      "region": "New Brunswick",
+      "zero_shot_rmse": 3.1375892162323,
+      "few_shot_rmse": 2.8686070442199707,
+      "improvement_pct": 8.572893182471159
+    },
+    {
+      "region": "Nova Scotia",
+      "zero_shot_rmse": 3.13679838180542,
+      "few_shot_rmse": 2.870514154434204,
+      "improvement_pct": 8.489045037633337
+    },
+    {
+      "region": "Ontario",
+      "zero_shot_rmse": 3.1400372982025146,
+      "few_shot_rmse": 2.8773865699768066,
+      "improvement_pct": 8.364573515609512
+    },
+    {
+      "region": "Prince Edward Island",
+      "zero_shot_rmse": 3.135211944580078,
+      "few_shot_rmse": 2.8655359745025635,
+      "improvement_pct": 8.601522794773427
+    },
+    {
+      "region": "Quebec",
+      "zero_shot_rmse": 3.143523931503296,
+      "few_shot_rmse": 2.8734593391418457,
+      "improvement_pct": 8.591141605602472
+    },
+    {
+      "region": "Saskatchewan",
+      "zero_shot_rmse": 3.13956880569458,
+      "few_shot_rmse": 2.863635540008545,
+      "improvement_pct": 8.788890537628758
+    }
+  ]
+}
